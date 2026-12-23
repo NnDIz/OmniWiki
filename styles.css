@@ -90,25 +90,25 @@ article[data-id="naruto"],article[data-id^="naruto-"] .article-image,
 article[data-id^="onepiece-"] .article-image,
 article[data-id^="jjk-"] .article-image,
 article[data-id^="aot-"] .article-image,
-article[data-id^="dragonball-"] .article-image{background:radial-gradient(ellipse at 50% 30%,#222b45 0%,#0a1020 72%);display:flex;align-items:center;justify-content:center;overflow:hidden}
+article[data-id^="dragonball-"],article[data-id^="demon-"] .article-image{background:radial-gradient(ellipse at 50% 30%,#222b45 0%,#0a1020 72%);display:flex;align-items:center;justify-content:center;overflow:hidden}
 article[data-id^="bleach-"] .article-image img,
 article[data-id^="naruto-"] .article-image img,
 article[data-id^="onepiece-"] .article-image img,
 article[data-id^="jjk-"] .article-image img,
 article[data-id^="aot-"] .article-image img,
-article[data-id^="dragonball-"] .article-image img{width:100%;height:100%;object-fit:contain;object-position:center center;padding:8px;filter:drop-shadow(0 10px 24px #0008);transition:transform .4s ease,filter .4s ease}
+article[data-id^="dragonball-"],article[data-id^="demon-"] .article-image img{width:100%;height:100%;object-fit:contain;object-position:center center;padding:8px;filter:drop-shadow(0 10px 24px #0008);transition:transform .4s ease,filter .4s ease}
 article[data-id^="bleach-"]:hover .article-image img,
 article[data-id^="naruto-"]:hover .article-image img,
 article[data-id^="onepiece-"]:hover .article-image img,
 article[data-id^="jjk-"]:hover .article-image img,
 article[data-id^="aot-"]:hover .article-image img,
-article[data-id^="dragonball-"]:hover .article-image img{transform:scale(1.035);filter:drop-shadow(0 12px 28px #000a)}
+article[data-id^="dragonball-"],article[data-id^="demon-"]:hover .article-image img{transform:scale(1.035);filter:drop-shadow(0 12px 28px #000a)}
 article[data-id^="bleach-"] .article-image:after,
 article[data-id^="naruto-"] .article-image:after,
 article[data-id^="onepiece-"] .article-image:after,
 article[data-id^="jjk-"] .article-image:after,
 article[data-id^="aot-"] .article-image:after,
-article[data-id^="dragonball-"] .article-image:after{background:linear-gradient(0deg,#070914d9 0%,transparent 42%);pointer-events:none}
+article[data-id^="dragonball-"],article[data-id^="demon-"] .article-image:after{background:linear-gradient(0deg,#070914d9 0%,transparent 42%);pointer-events:none}
 .article-modal .modal-cover{background-position:center top;background-repeat:no-repeat;background-size:contain;background-color:#080d19}
 .modal-body{line-height:1.8}
 .modal-body h3{margin-top:30px}
