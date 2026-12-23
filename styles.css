@@ -86,7 +86,7 @@
 
 /* Character portraits: show the complete head and silhouette instead of cropping the top */
 article[data-id^="bleach-"] .article-image,
-article[data-id^="naruto-"] .article-image,
+article[data-id="naruto"],article[data-id^="naruto-"] .article-image,
 article[data-id^="onepiece-"] .article-image,
 article[data-id^="jjk-"] .article-image,
 article[data-id^="aot-"] .article-image,
@@ -112,3 +112,9 @@ article[data-id^="dragonball-"] .article-image:after{background:linear-gradient(
 .article-modal .modal-cover{background-position:center top;background-repeat:no-repeat;background-size:contain;background-color:#080d19}
 .modal-body{line-height:1.8}
 .modal-body h3{margin-top:30px}
+
+/* Compact article contents preview */
+.article-topics{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 16px}
+.article-topics span{display:inline-flex;align-items:center;padding:5px 8px;border:1px solid #9db4ff20;border-radius:6px;background:#11182a;color:#aab8d5;font-size:9px;line-height:1.35;letter-spacing:.02em}
+.article-info p{min-height:64px}
+.article-meta{margin-top:5px}
