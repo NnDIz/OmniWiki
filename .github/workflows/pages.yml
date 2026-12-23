@@ -1,4 +1,4 @@
-name: Deploy OmniWili to GitHub Pages
+name: Deploy OmniWiki to GitHub Pages
 
 on:
   push:
