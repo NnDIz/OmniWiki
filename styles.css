@@ -73,3 +73,13 @@
 .save-article{border:1px solid #75e9ff55;border-radius:8px;background:#0c1a2b;color:#b9f4ff;padding:11px 16px}
 @media(max-width:700px){.topbar{height:72px;padding:0 18px}.menu-button{display:flex}.main-nav{display:none}.main-nav.menu-open{display:flex;position:absolute;top:72px;left:12px;right:12px;height:auto;padding:16px;background:#0c1223f5;border:1px solid var(--line);border-radius:12px;flex-direction:column;gap:0;align-items:stretch}.main-nav.menu-open a{height:auto;padding:13px 10px}.icon-button{padding:10px 11px}.saved-label{display:none}.article-image{height:220px}.section{padding-top:65px;padding-bottom:55px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Nested taxonomy: fictional worlds */
+.subcategory-panel{margin:18px 0 8px;padding:18px 20px;border:1px solid #a995ff35;border-radius:13px;background:linear-gradient(120deg,#17132bba,#0d1325d9);animation:subcat-in .28s ease both}
+.subcategory-panel[hidden]{display:none}
+.subcategory-label{display:block;margin-bottom:12px;color:#8f9bb9;font:600 9px var(--font);letter-spacing:.16em}
+.subcategory-list{display:flex;flex-wrap:wrap;gap:9px}
+.subcategory-chip{display:inline-flex;align-items:center;gap:12px;padding:10px 14px;border:1px solid #a995ff35;border-radius:8px;background:#111629;color:#b9c3df;font:500 12px var(--font);cursor:pointer;transition:.2s}
+.subcategory-chip span{color:#8e9bbd;font:600 10px var(--display)}
+.subcategory-chip:hover,.subcategory-chip.active{border-color:#b69cffaa;background:#251d40;color:#f2eaff;box-shadow:0 0 20px #a995ff18}
+@keyframes subcat-in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
